@@ -35,3 +35,19 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Build
+dist/
+build/
+
+# Cache
+.cache/
+npm-debug.log*
+yarn-error.log*
